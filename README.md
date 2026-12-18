@@ -2,6 +2,10 @@
 
 # 🔬 VIVISECT v2.0
 **Zero-budget Linux kernel research & runtime analysis platform**
+> **Research / authorised-lab only.** This repository documents kernel
+> instrumentation for learning and defensive analysis — how implants work,
+> so detection can be built. It is not an operational offensive tool.
+> Do not run on any system you do not own or have written authorisation to test.
 
 <span style="color:#7DD3FC">WSL2 · Docker Desktop · Lua · Zig · eBPF · UEFI</span> · <span style="color:#00E676">Built for $0</span>
 
