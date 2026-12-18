@@ -80,9 +80,9 @@ flowchart LR
 |------|---------|--------|
 | `vivisect.lua` + `run_all_validators.lua` | Validation suite + dynamic tracing | <span style="color:#00BFA5">Lua</span> |
 | `dumps/` | Live captures, OEP dumping, unpacking | <span style="color:#FFA726">Dumps</span> |
-| `ebpf_rootkit/` | eBPF stealth implants | <span style="color:#FF5252">eBPF</span> |
-| `chapter2_implant.zig` + `uefi_shell.c` | Zig/UEFI implants | <span style="color:#F7A41D">Zig</span> |
-| `neural/` `web/` `c2/` | Analysis + infra | <span style="color:#AB47BC">Neural</span> |
+| `ebpf_rootkit/` | eBPF stealth lab examples(for detection study) | <span style="color:#FF5252">eBPF</span> |
+| `chapter2_implant.zig` + `uefi_shell.c` | Zig/UEFI lab harness | <span style="color:#F7A41D">Zig</span> |
+| `neural/` `web/` `c2/` | Analysis + Analyses harness + lab dashboard | <span style="color:#AB47BC">Neural</span> |
 | `Dockerfile` + `deploy.sh` | Reproducible env | <span style="color:#0288D1">Docker</span> |
 
 > [!NOTE]
